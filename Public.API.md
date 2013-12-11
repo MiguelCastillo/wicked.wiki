@@ -8,7 +8,7 @@ Public
 </header>
 <article>
 <div class="container-overview">
-<div class="description"><p>Public wicked Public</p></div>
+<div class="description"><p>Public wicked API</p></div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
