@@ -1,14 +1,14 @@
 <div class="jsdoc-githubify">
-<h1 class="page-title">Namespace: API</h1>
+<h1 class="page-title">Namespace: Public</h1>
 <section>
 <header>
 <h2>
-API
+Public
 </h2>
 </header>
 <article>
 <div class="container-overview">
-<div class="description"><p>Public wicked API</p></div>
+<div class="description"><p>Public wicked Public</p></div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
