@@ -16,7 +16,7 @@ Public
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L10">lineno 10</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L9">lineno 9</a>
 </li>
 </ul></dd>
 </dl>
@@ -29,6 +29,12 @@ Public
 <dd>
 <div class="description">
 <p>Generates jsdoc wiki pages for project of current working directory and updates github wiki with them.</p>
+<h5>Note</h5>
+<p>It is assumed that this is run from the root of the project whose wiki should be generated.
+Additionally the currently checked out branch will be used when generating blob urls to link source examples.</p>
+<p>However the github remote and branch can also be set via environment vars as explained in the
+[documentation of jsdoc-githubify]{@link https://github.com/thlorenz/jsdoc-githubify#note) which is used
+by wicked under the hood.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -59,13 +65,7 @@ Public
 <td class="type">
 <span class="param-type">function</span>
 </td>
-<td class="description last"><p>called back when wicked finished generating the wiki page</p>
-<h5>Note</h5>
-<p>It is assumed that this is run from the root of the project whose wiki should be generated.
-Additionally the currently checked out branch will be used when generating blob urls to link source examples.</p>
-<p>However the github remote and branch can also be set via environment vars as explained in the
-[documentation of jsdoc-githubify]{@link https://github.com/thlorenz/jsdoc-githubify#note) which is used
-by wicked under the hood.</p></td>
+<td class="description last"><p>called back when wicked finished generating the wiki page</p></td>
 </tr>
 </tbody>
 </table>
@@ -75,7 +75,7 @@ by wicked under the hood.</p></td>
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L14">lineno 14</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L13">lineno 13</a>
 </li>
 </ul></dd>
 </dl>

@@ -98,7 +98,7 @@ Internal
 <td class="type">
 <span class="param-type">function</span>
 </td>
-<td class="description last"></td>
+<td class="description last"><p>called back when all files were removed</p></td>
 </tr>
 </tbody>
 </table>
