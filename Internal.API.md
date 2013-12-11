@@ -1,3 +1,4 @@
+<!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Namespace: Internal</h1>
 <section>
@@ -15,7 +16,7 @@ Internal
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L19">lineno 19</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L59">lineno 59</a>
 </li>
 </ul></dd>
 </dl>
@@ -44,7 +45,7 @@ Internal
 <td class="type">
 <span class="param-type">function</span>
 </td>
-<td class="description last"><p>called back with directory to which wiki was cloned</p></td>
+<td class="description last"><p>called back info about root dir, wiki dir and wiki repo url</p></td>
 </tr>
 </tbody>
 </table>
@@ -55,6 +56,59 @@ Internal
 <a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js">lib/clone-wiki.js</a>
 <span>, </span>
 <a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js#L42">lineno 42</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="removeFiles"><span class="type-signature">&lt;static> </span>removeFiles<span class="signature">(root, fileFilter, cb)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Removes the files matching the file filter in root and all subdirectories</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>root</code></td>
+<td class="type">
+<span class="param-type">Stirng</span>
+</td>
+<td class="description last"><p>directory</p></td>
+</tr>
+<tr>
+<td class="name"><code>fileFilter</code></td>
+<td class="type">
+<span class="param-type">String</span>
+|
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>needs to return true to cause the file to be deleted</p></td>
+</tr>
+<tr>
+<td class="name"><code>cb</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/remove-files.js">lib/remove-files.js</a>
+<span>, </span>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/remove-files.js#L12">lineno 12</a>
 </li>
 </ul></dd>
 </dl>
@@ -187,7 +241,7 @@ Type
 <td class="type">
 <span class="param-type">function</span>
 </td>
-<td class="description last"><p>called back when jsdocs were generated</p></td>
+<td class="description last"><p>called back with jsdoc output dir</p></td>
 </tr>
 </tbody>
 </table>
@@ -197,7 +251,165 @@ Type
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/lib/run-jsdoc.js">lib/run-jsdoc.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/run-jsdoc.js#L21">lineno 21</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/run-jsdoc.js#L19">lineno 19</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="sidebar"><span class="type-signature">&lt;static> </span>sidebar<span class="signature">(wikidir, apifiles, cb)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Updates _Sidebar.md to link to API wiki pages</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>wikidir</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="description last"><p>in which _Sidebar.md is stored</p></td>
+</tr>
+<tr>
+<td class="name"><code>apifiles</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;String></span>
+</td>
+<td class="description last"><p>API wiki pages</p></td>
+</tr>
+<tr>
+<td class="name"><code>cb</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>called back when _Sidebar.md was updated</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar.js">lib/sidebar.js</a>
+<span>, </span>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar.js#L12">lineno 12</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="sidebarAddApi"><span class="type-signature">&lt;static> </span>sidebarAddApi<span class="signature">(sidebar, linkedfiles)</span><span class="type-signature"> &rarr; {String}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Updates the sidebar's links to API wiki pages</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>sidebar</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="description last"><p>current sidebar content</p></td>
+</tr>
+<tr>
+<td class="name"><code>linkedfiles</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;String></span>
+</td>
+<td class="description last"><p>API wiki pages</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar-update-api.js">lib/sidebar-update-api.js</a>
+<span>, </span>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar-update-api.js#L16">lineno 16</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>sidebar with updated API links</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">String</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="wikify"><span class="type-signature">&lt;static> </span>wikify<span class="signature">(wikidir, jsdocsdir, cb)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Generates wiki compatible <code>*.API.md</code> files from <code>*.html</code> jsdoc files</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>wikidir</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="description last"><p>where the generated <code>*.API.md</code> files will be stored</p></td>
+</tr>
+<tr>
+<td class="name"><code>jsdocsdir</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="description last"><p>where the <code>*.html</code> files where output by jsdoc</p></td>
+</tr>
+<tr>
+<td class="name"><code>cb</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>called back with the names of generated .API.md files</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/wikify.js">lib/wikify.js</a>
+<span>, </span>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/wikify.js#L105">lineno 105</a>
 </li>
 </ul></dd>
 </dl>

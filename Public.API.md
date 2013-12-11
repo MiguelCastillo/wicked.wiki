@@ -1,3 +1,4 @@
+<!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Namespace: Public</h1>
 <section>
@@ -15,7 +16,7 @@ Public
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L3">lineno 3</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L10">lineno 10</a>
 </li>
 </ul></dd>
 </dl>
@@ -23,7 +24,7 @@ Public
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="wicked"><span class="type-signature">&lt;static> </span>wicked<span class="signature">(root)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="wicked"><span class="type-signature">&lt;static> </span>wicked<span class="signature">(args, jsdocargs, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -40,11 +41,31 @@ Public
 </thead>
 <tbody>
 <tr>
-<td class="name"><code>root</code></td>
+<td class="name"><code>args</code></td>
 <td class="type">
-<span class="param-type">String</span>
+<span class="param-type">Array.&lt;String></span>
 </td>
-<td class="description last"><p>of the project</p></td>
+<td class="description last"><p>consumed by wicked</p></td>
+</tr>
+<tr>
+<td class="name"><code>jsdocargs</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;String></span>
+</td>
+<td class="description last"><p>consumed by jsdoc</p></td>
+</tr>
+<tr>
+<td class="name"><code>cb</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="description last"><p>called back when wicked finished generating the wiki page</p>
+<h5>Note</h5>
+<p>It is assumed that this is run from the root of the project whose wiki should be generated.
+Additionally the currently checked out branch will be used when generating blob urls to link source examples.</p>
+<p>However the github remote and branch can also be set via environment vars as explained in the
+[documentation of jsdoc-githubify]{@link https://github.com/thlorenz/jsdoc-githubify#note) which is used
+by wicked under the hood.</p></td>
 </tr>
 </tbody>
 </table>
@@ -54,7 +75,7 @@ Public
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L7">lineno 7</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L14">lineno 14</a>
 </li>
 </ul></dd>
 </dl>
