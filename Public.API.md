@@ -16,7 +16,7 @@ Public
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L9">lineno 9</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L12">lineno 12</a>
 </li>
 </ul></dd>
 </dl>
@@ -75,7 +75,7 @@ by wicked under the hood.</p>
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L13">lineno 13</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L27">lineno 27</a>
 </li>
 </ul></dd>
 </dl>

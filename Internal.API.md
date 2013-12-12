@@ -16,7 +16,7 @@ Internal
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L59">lineno 59</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L76">lineno 76</a>
 </li>
 </ul></dd>
 </dl>
@@ -56,6 +56,48 @@ Internal
 <a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js">lib/clone-wiki.js</a>
 <span>, </span>
 <a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js#L42">lineno 42</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="commitWiki"><span class="type-signature">&lt;static> </span>commitWiki<span class="signature">(url, cb)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Commits all changes that were applied to the wiki due to re-generating the API docs.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>url</code></td>
+<td class="type">
+</td>
+<td class="description last"></td>
+</tr>
+<tr>
+<td class="name"><code>cb</code></td>
+<td class="type">
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/commit-wiki.js">lib/commit-wiki.js</a>
+<span>, </span>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/commit-wiki.js#L9">lineno 9</a>
 </li>
 </ul></dd>
 </dl>
