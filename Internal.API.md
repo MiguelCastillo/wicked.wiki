@@ -61,7 +61,7 @@ Internal
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="commitWiki"><span class="type-signature">&lt;static> </span>commitWiki<span class="signature">(url, cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="commitWiki"><span class="type-signature">&lt;static> </span>commitWiki<span class="signature">(repo, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -78,16 +78,45 @@ Internal
 </thead>
 <tbody>
 <tr>
+<td class="name"><code>repo</code></td>
+<td class="type">
+<span class="param-type">Object</span>
+</td>
+<td class="description last"><p>information about the wiki repo to be committed</p>
+<h6>Properties</h6>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
 <td class="name"><code>url</code></td>
 <td class="type">
+<span class="param-type">String</span>
 </td>
-<td class="description last"></td>
+<td class="description last"><p>github url to the repo</p></td>
+</tr>
+<tr>
+<td class="name"><code>dir</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="description last"><p>directory into which the repo is currenly checked out</p></td>
+</tr>
+</tbody>
+</table>
+</td>
 </tr>
 <tr>
 <td class="name"><code>cb</code></td>
 <td class="type">
+<span class="param-type">function</span>
 </td>
-<td class="description last"></td>
+<td class="description last"><p>called back when wiki is committed</p></td>
 </tr>
 </tbody>
 </table>
