@@ -247,7 +247,7 @@ Internal
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/lib/run.js">lib/run.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/run.js#L6">lineno 6</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/lib/run.js#L7">lineno 7</a>
 </li>
 </ul></dd>
 </dl>
