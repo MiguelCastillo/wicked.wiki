@@ -33,7 +33,7 @@ Public
 <p>It is assumed that this is run from the root of the project whose wiki should be generated.
 Additionally the currently checked out branch will be used when generating blob urls to link source examples.</p>
 <p>However the github remote and branch can also be set via environment vars as explained in the
-[documentation of jsdoc-githubify]{@link https://github.com/thlorenz/jsdoc-githubify#note) which is used
+<a href="https://github.com/thlorenz/jsdoc-githubify#note">documentation of jsdoc-githubify</a> which is used
 by wicked under the hood.</p>
 </div>
 <h5>Parameters:</h5>
@@ -91,7 +91,7 @@ by wicked under the hood.</p>
 <td class="attributes">
 &lt;optional><br>
 </td>
-<td class="description last"><p>(info) level at which to log: info|verbose|silly</p></td>
+<td class="description last"><p>(info) level at which to log: silly|verbose|info|warn|error|silent</p></td>
 </tr>
 </tbody>
 </table>
