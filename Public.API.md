@@ -51,7 +51,51 @@ by wicked under the hood.</p>
 <td class="type">
 <span class="param-type">Array.&lt;String></span>
 </td>
-<td class="description last"><p>consumed by wicked</p></td>
+<td class="description last"><p>consumed by wicked</p>
+<h6>Properties</h6>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Argument</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>noclean</code></td>
+<td class="type">
+<span class="param-type">Boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>(false) if true, the temp directory into which wiki is checked out will <strong>not be removed</strong> when done</p></td>
+</tr>
+<tr>
+<td class="name"><code>nocommit(false)</code></td>
+<td class="type">
+<span class="param-type">Boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>if true, the updated wiki will <strong>not be committed automatically</strong></p></td>
+</tr>
+<tr>
+<td class="name"><code>loglevel</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>(info) level at which to log: info|verbose|silly</p></td>
+</tr>
+</tbody>
+</table>
+</td>
 </tr>
 <tr>
 <td class="name"><code>jsdocargs</code></td>

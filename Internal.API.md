@@ -16,7 +16,7 @@ Internal
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L76">lineno 76</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L79">lineno 79</a>
 </li>
 </ul></dd>
 </dl>
