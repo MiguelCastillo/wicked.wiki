@@ -49,7 +49,7 @@ by wicked under the hood.</p>
 <tr>
 <td class="name"><code>args</code></td>
 <td class="type">
-<span class="param-type">Array.&lt;String></span>
+<span class="param-type">Object</span>
 </td>
 <td class="description last"><p>consumed by wicked</p>
 <h6>Properties</h6>
