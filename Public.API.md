@@ -16,7 +16,7 @@ Public
 <li>
 <a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L12">lineno 12</a>
+<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L23">lineno 23</a>
 </li>
 </ul></dd>
 </dl>

@@ -24,7 +24,7 @@ Internal
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="cloneWiki"><span class="type-signature">&lt;private, static> </span>cloneWiki<span class="signature">(cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="cloneWiki"><span class="type-signature">&lt;static> </span>cloneWiki<span class="signature">(cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -61,7 +61,7 @@ Internal
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="commitWiki"><span class="type-signature">&lt;private, static> </span>commitWiki<span class="signature">(repo, cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="commitWiki"><span class="type-signature">&lt;static> </span>commitWiki<span class="signature">(repo, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -132,7 +132,7 @@ Internal
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="removeFiles"><span class="type-signature">&lt;private, static> </span>removeFiles<span class="signature">(root, fileFilter, cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="removeFiles"><span class="type-signature">&lt;static> </span>removeFiles<span class="signature">(root, fileFilter, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -185,7 +185,7 @@ Internal
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="run"><span class="type-signature">&lt;private, static> </span>run<span class="signature">(bin, args, <span class="optional">cwd</span>, cb)</span><span class="type-signature"> &rarr; {Object}</span></h4>
+<h4 class="name" id="run"><span class="type-signature">&lt;static> </span>run<span class="signature">(bin, args, <span class="optional">cwd</span>, cb)</span><span class="type-signature"> &rarr; {Object}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -265,7 +265,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="runJsdoc"><span class="type-signature">&lt;private, static> </span>runJsdoc<span class="signature">(projectroot, wikiroot, jsdocargs, cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="runJsdoc"><span class="type-signature">&lt;static> </span>runJsdoc<span class="signature">(projectroot, wikiroot, jsdocargs, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -328,7 +328,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="sidebar"><span class="type-signature">&lt;private, static> </span>sidebar<span class="signature">(wikidir, apifiles, cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="sidebar"><span class="type-signature">&lt;static> </span>sidebar<span class="signature">(wikidir, apifiles, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -379,7 +379,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="sidebarAddApi"><span class="type-signature">&lt;private, static> </span>sidebarAddApi<span class="signature">(sidebar, linkedfiles)</span><span class="type-signature"> &rarr; {String}</span></h4>
+<h4 class="name" id="sidebarAddApi"><span class="type-signature">&lt;static> </span>sidebarAddApi<span class="signature">(sidebar, linkedfiles)</span><span class="type-signature"> &rarr; {String}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -435,7 +435,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="wikify"><span class="type-signature">&lt;private, static> </span>wikify<span class="signature">(wikidir, jsdocsdir, cb)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="wikify"><span class="type-signature">&lt;static> </span>wikify<span class="signature">(wikidir, jsdocsdir, cb)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
