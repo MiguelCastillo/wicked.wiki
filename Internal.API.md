@@ -14,9 +14,9 @@ Internal
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L79">lineno 79</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/index.js#L90">lineno 90</a>
 </li>
 </ul></dd>
 </dl>
@@ -53,9 +53,9 @@ Internal
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js">lib/clone-wiki.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/clone-wiki.js">lib/clone-wiki.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/clone-wiki.js#L42">lineno 42</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/clone-wiki.js#L42">lineno 42</a>
 </li>
 </ul></dd>
 </dl>
@@ -124,9 +124,9 @@ Internal
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/commit-wiki.js">lib/commit-wiki.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/commit-wiki.js">lib/commit-wiki.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/commit-wiki.js#L7">lineno 7</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/commit-wiki.js#L7">lineno 7</a>
 </li>
 </ul></dd>
 </dl>
@@ -177,9 +177,9 @@ Internal
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/remove-files.js">lib/remove-files.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/remove-files.js">lib/remove-files.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/remove-files.js#L12">lineno 12</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/remove-files.js#L12">lineno 12</a>
 </li>
 </ul></dd>
 </dl>
@@ -245,9 +245,9 @@ Internal
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/run.js">lib/run.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/run.js">lib/run.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/run.js#L7">lineno 7</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/run.js#L7">lineno 7</a>
 </li>
 </ul></dd>
 </dl>
@@ -320,9 +320,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/run-jsdoc.js">lib/run-jsdoc.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/run-jsdoc.js">lib/run-jsdoc.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/run-jsdoc.js#L19">lineno 19</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/run-jsdoc.js#L19">lineno 19</a>
 </li>
 </ul></dd>
 </dl>
@@ -371,9 +371,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar.js">lib/sidebar.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/sidebar.js">lib/sidebar.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar.js#L12">lineno 12</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/sidebar.js#L12">lineno 12</a>
 </li>
 </ul></dd>
 </dl>
@@ -415,9 +415,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar-update-api.js">lib/sidebar-update-api.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/sidebar-update-api.js">lib/sidebar-update-api.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/sidebar-update-api.js#L16">lineno 16</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/sidebar-update-api.js#L16">lineno 16</a>
 </li>
 </ul></dd>
 </dl>
@@ -478,9 +478,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/wikify.js">lib/wikify.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/wikify.js">lib/wikify.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/lib/wikify.js#L105">lineno 105</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/lib/wikify.js#L105">lineno 105</a>
 </li>
 </ul></dd>
 </dl>

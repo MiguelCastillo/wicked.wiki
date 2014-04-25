@@ -14,9 +14,9 @@ Public
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L23">lineno 23</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/index.js#L28">lineno 28</a>
 </li>
 </ul></dd>
 </dl>
@@ -117,9 +117,9 @@ by wicked under the hood.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js">index.js</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/thlorenz/wicked/blob/master/index.js#L27">lineno 27</a>
+<a href="https://github.com/thlorenz/wicked/blob/toc/index.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>
